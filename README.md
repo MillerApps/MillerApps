@@ -6,7 +6,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### 👷 Check out what I'm currently working on
 
-- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (1 day ago)
+- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (2 days ago)
 - [MillerApps/MillerApps.github.io](https://github.com/MillerApps/MillerApps.github.io) - Personal site (9 months ago)
 
 #### 🌱 My latest projects
@@ -44,12 +44,12 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
-- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline. (today)
-- [mkb79/audible-rs](https://github.com/mkb79/audible-rs) - Command-line tool and Rust library for your own Audible account — a Rust reimplementation of mkb79/Audible and audible-cli. (today)
-- [DeterminateSystems/zero-to-nix](https://github.com/DeterminateSystems/zero-to-nix) - Zero to Nix is your guide to learning Nix and flakes. Created by Determinate Systems. (today)
-- [zacharyinserra/deskhub](https://github.com/zacharyinserra/deskhub) - A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B: PC stats, Claude Code usage, calendar, media, Steam and 3D printer, fed by a Windows companion (today)
-- [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) - Native LLM inference server for Apple Silicon. OpenAI &#43; Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation. (2 days ago)
-- [mh-mobile/RoamRun](https://github.com/mh-mobile/RoamRun) - Run and debug your iPhone from Xcode wherever it is — keeps wireless debugging working over Tailscale when the iPhone is on another network. (2 days ago)
+- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline. (1 day ago)
+- [mkb79/audible-rs](https://github.com/mkb79/audible-rs) - Command-line tool and Rust library for your own Audible account — a Rust reimplementation of mkb79/Audible and audible-cli. (1 day ago)
+- [DeterminateSystems/zero-to-nix](https://github.com/DeterminateSystems/zero-to-nix) - Zero to Nix is your guide to learning Nix and flakes. Created by Determinate Systems. (1 day ago)
+- [zacharyinserra/deskhub](https://github.com/zacharyinserra/deskhub) - A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B: PC stats, Claude Code usage, calendar, media, Steam and 3D printer, fed by a Windows companion (1 day ago)
+- [ddalcu/mlx-serve](https://github.com/ddalcu/mlx-serve) - Native LLM inference server for Apple Silicon. OpenAI &#43; Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation. (3 days ago)
+- [mh-mobile/RoamRun](https://github.com/mh-mobile/RoamRun) - Run and debug your iPhone from Xcode wherever it is — keeps wireless debugging working over Tailscale when the iPhone is on another network. (3 days ago)
 - [tailscale/tailcat](https://github.com/tailscale/tailcat) - like netcat, but over Tailscale&#39;s data plane, without Tailscale&#39;s control plane (2 weeks ago)
 - [lab421/forel](https://github.com/lab421/forel) - File automation for macOS. The open source Hazel alternative for macOS. (1 month ago)
 - [fif7y/dimble](https://github.com/fif7y/dimble) - A calm menu bar, done the native way. Hides the icons you don&#39;t need until you do. (2 months ago)
