@@ -6,7 +6,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### 👷 Check out what I'm currently working on
 
-- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (1 day ago)
+- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (2 days ago)
 - [MillerApps/MillerApps.github.io](https://github.com/MillerApps/MillerApps.github.io) - Personal site (9 months ago)
 
 #### 🌱 My latest projects
@@ -44,16 +44,16 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
-- [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) - Native iPhone app for your Hermes agent (today)
-- [anomalyco/openmono](https://github.com/anomalyco/openmono) - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (1 day ago)
-- [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) - Command line Kiwix tools: kiwix-serve, kiwix-manage, ... (1 day ago)
-- [rafaelmardojai/blanket](https://github.com/rafaelmardojai/blanket) - Listen to different sounds (1 day ago)
-- [codybrom/Blankie](https://github.com/codybrom/Blankie) - Free, open-source ambient sound mixer for iPhone, iPad, Mac, CarPlay and HomeView. Layer rain, waves, fans and more for sleep and focus with no ads, subscriptions, accounts or tracking. (1 day ago)
-- [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR &#43; translate, scroll capture, beautify, and more. No Electron, no subscription. (2 days ago)
-- [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better &#39;df&#39; alternative (3 days ago)
-- [Homebrew/brew](https://github.com/Homebrew/brew) - 🍺 The Package Manager for Everywhere (3 days ago)
-- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline. (4 days ago)
-- [mkb79/audible-rs](https://github.com/mkb79/audible-rs) - Command-line tool and Rust library for your own Audible account — a Rust reimplementation of mkb79/Audible and audible-cli. (4 days ago)
+- [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) - Native iPhone app for your Hermes agent (1 day ago)
+- [anomalyco/openmono](https://github.com/anomalyco/openmono) - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (2 days ago)
+- [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) - Command line Kiwix tools: kiwix-serve, kiwix-manage, ... (2 days ago)
+- [rafaelmardojai/blanket](https://github.com/rafaelmardojai/blanket) - Listen to different sounds (2 days ago)
+- [codybrom/Blankie](https://github.com/codybrom/Blankie) - Free, open-source ambient sound mixer for iPhone, iPad, Mac, CarPlay and HomeView. Layer rain, waves, fans and more for sleep and focus with no ads, subscriptions, accounts or tracking. (2 days ago)
+- [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR &#43; translate, scroll capture, beautify, and more. No Electron, no subscription. (3 days ago)
+- [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better &#39;df&#39; alternative (4 days ago)
+- [Homebrew/brew](https://github.com/Homebrew/brew) - 🍺 The Package Manager for Everywhere (4 days ago)
+- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline. (5 days ago)
+- [mkb79/audible-rs](https://github.com/mkb79/audible-rs) - Command-line tool and Rust library for your own Audible account — a Rust reimplementation of mkb79/Audible and audible-cli. (5 days ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
