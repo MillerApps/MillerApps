@@ -44,6 +44,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
+- [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. (today)
 - [lgse/strata](https://github.com/lgse/strata) - The best file manager on Linux (1 day ago)
 - [AerialScreensaver/Aerial](https://github.com/AerialScreensaver/Aerial) - Aerial app and screensaver for macOS (2 days ago)
 - [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) - Native iPhone app for your Hermes agent (5 days ago)
@@ -53,7 +54,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [codybrom/Blankie](https://github.com/codybrom/Blankie) - Free, open-source ambient sound mixer for iPhone, iPad, Mac, CarPlay and HomeView. Layer rain, waves, fans and more for sleep and focus with no ads, subscriptions, accounts or tracking. (6 days ago)
 - [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR &#43; translate, scroll capture, beautify, and more. No Electron, no subscription. (1 week ago)
 - [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better &#39;df&#39; alternative (1 week ago)
-- [Homebrew/brew](https://github.com/Homebrew/brew) - 🍺 The Package Manager for Everywhere (1 week ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
