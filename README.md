@@ -6,7 +6,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### 👷 Check out what I'm currently working on
 
-- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (1 day ago)
+- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (2 days ago)
 - [MillerApps/MillerApps.github.io](https://github.com/MillerApps/MillerApps.github.io) - Personal site (9 months ago)
 
 #### 🌱 My latest projects
@@ -44,14 +44,14 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
-- [lgse/strata](https://github.com/lgse/strata) - The best file manager on Linux (today)
-- [AerialScreensaver/Aerial](https://github.com/AerialScreensaver/Aerial) - Aerial app and screensaver for macOS (1 day ago)
-- [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) - Native iPhone app for your Hermes agent (4 days ago)
-- [anomalyco/openmono](https://github.com/anomalyco/openmono) - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (5 days ago)
-- [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) - Command line Kiwix tools: kiwix-serve, kiwix-manage, ... (5 days ago)
-- [rafaelmardojai/blanket](https://github.com/rafaelmardojai/blanket) - Listen to different sounds (5 days ago)
-- [codybrom/Blankie](https://github.com/codybrom/Blankie) - Free, open-source ambient sound mixer for iPhone, iPad, Mac, CarPlay and HomeView. Layer rain, waves, fans and more for sleep and focus with no ads, subscriptions, accounts or tracking. (5 days ago)
-- [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR &#43; translate, scroll capture, beautify, and more. No Electron, no subscription. (6 days ago)
+- [lgse/strata](https://github.com/lgse/strata) - The best file manager on Linux (1 day ago)
+- [AerialScreensaver/Aerial](https://github.com/AerialScreensaver/Aerial) - Aerial app and screensaver for macOS (2 days ago)
+- [uzairansaruzi/hermex](https://github.com/uzairansaruzi/hermex) - Native iPhone app for your Hermes agent (5 days ago)
+- [anomalyco/openmono](https://github.com/anomalyco/openmono) - OpenMono, a monospace family for code and terminals. 90 styles, code ligatures, SIL OFL 1.1. (6 days ago)
+- [kiwix/kiwix-tools](https://github.com/kiwix/kiwix-tools) - Command line Kiwix tools: kiwix-serve, kiwix-manage, ... (6 days ago)
+- [rafaelmardojai/blanket](https://github.com/rafaelmardojai/blanket) - Listen to different sounds (6 days ago)
+- [codybrom/Blankie](https://github.com/codybrom/Blankie) - Free, open-source ambient sound mixer for iPhone, iPad, Mac, CarPlay and HomeView. Layer rain, waves, fans and more for sleep and focus with no ads, subscriptions, accounts or tracking. (6 days ago)
+- [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR &#43; translate, scroll capture, beautify, and more. No Electron, no subscription. (1 week ago)
 - [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better &#39;df&#39; alternative (1 week ago)
 - [Homebrew/brew](https://github.com/Homebrew/brew) - 🍺 The Package Manager for Everywhere (1 week ago)
 
