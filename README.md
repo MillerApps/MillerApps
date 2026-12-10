@@ -44,6 +44,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
+- [donnes/monodrive](https://github.com/donnes/monodrive) - A fast file manager for macOS built with GPUI (today)
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. (1 day ago)
 - [lgse/strata](https://github.com/lgse/strata) - The best file manager on Linux (2 days ago)
 - [AerialScreensaver/Aerial](https://github.com/AerialScreensaver/Aerial) - Aerial app and screensaver for macOS (3 days ago)
@@ -53,7 +54,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [rafaelmardojai/blanket](https://github.com/rafaelmardojai/blanket) - Listen to different sounds (1 week ago)
 - [codybrom/Blankie](https://github.com/codybrom/Blankie) - Free, open-source ambient sound mixer for iPhone, iPad, Mac, CarPlay and HomeView. Layer rain, waves, fans and more for sleep and focus with no ads, subscriptions, accounts or tracking. (1 week ago)
 - [sw33tLie/macshot](https://github.com/sw33tLie/macshot) - Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR &#43; translate, scroll capture, beautify, and more. No Electron, no subscription. (1 week ago)
-- [muesli/duf](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better &#39;df&#39; alternative (1 week ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
