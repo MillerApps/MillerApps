@@ -45,7 +45,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 #### ⭐ Recent Stars
 
 - [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. (1 day ago)
-- [donnes/monodrive](https://github.com/donnes/monodrive) - A fast file manager for macOS built with GPUI (1 day ago)
+- [donnes/monodrive](https://github.com/donnes/monodrive) - A fast file manager built with Rust &#43; GPUI (1 day ago)
 - [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. (2 days ago)
 - [lgse/strata](https://github.com/lgse/strata) - The best file manager on Linux (3 days ago)
 - [AerialScreensaver/Aerial](https://github.com/AerialScreensaver/Aerial) - Aerial app and screensaver for macOS (4 days ago)
