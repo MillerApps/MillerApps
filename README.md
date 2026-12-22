@@ -44,6 +44,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (today)
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (1 day ago)
 - [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - A Mac menu bar app for running local models with llama.cpp. (3 days ago)
 - [mshll/ghostwriter](https://github.com/mshll/ghostwriter) - System-wide, on-device AI autocomplete for macOS (6 days ago)
@@ -53,7 +54,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (1 week ago)
 - [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. (1 week ago)
 - [donnes/monodrive](https://github.com/donnes/monodrive) - A fast file manager built with Rust &#43; GPUI (1 week ago)
-- [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. (1 week ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
