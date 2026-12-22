@@ -62,10 +62,10 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 #### 👯 Check out some of my recent followers
 
 - [standardgalactic](https://github.com/standardgalactic)
-- [kpopdev](https://github.com/kpopdev)
 - [sabahmax-3](https://github.com/sabahmax-3)
 - [ShamuoonHaider](https://github.com/ShamuoonHaider)
 - [devops2626](https://github.com/devops2626)
+- [adelburieva](https://github.com/adelburieva)
 
 ### Skills  
 [![My Skills](https://skillicons.dev/icons?i=swift,md,git,apple,github,neovim)](https://skillicons.dev)
