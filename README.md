@@ -44,6 +44,8 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
+- [Psylar87/gotab](https://github.com/Psylar87/gotab) - A terminal UI for managing native cron jobs. A visual alternative to crontab -e, built with Go and Bubble Tea. (today)
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (today)
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 day ago)
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (2 days ago)
 - [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - A Mac menu bar app for running local models with llama.cpp. (4 days ago)
@@ -52,8 +54,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [cristipufu/strata-files](https://github.com/cristipufu/strata-files) - Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane. (1 week ago)
 - [crmne/spotifast](https://github.com/crmne/spotifast) - Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows. (1 week ago)
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (1 week ago)
-- [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) - SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. (1 week ago)
-- [donnes/monodrive](https://github.com/donnes/monodrive) - A fast file manager built with Rust &#43; GPUI (1 week ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
