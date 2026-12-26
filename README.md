@@ -6,8 +6,8 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### 👷 Check out what I'm currently working on
 
-- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (1 day ago)
-- [MillerApps/MillerApps.github.io](https://github.com/MillerApps/MillerApps.github.io) - Personal site (6 days ago)
+- [MillerApps/dotfiles](https://github.com/MillerApps/dotfiles) - Possibly the most overkill config setup I&#39;ve had to date! (2 days ago)
+- [MillerApps/MillerApps.github.io](https://github.com/MillerApps/MillerApps.github.io) - Personal site (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -44,13 +44,13 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (today)
-- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (2 days ago)
-- [Psylar87/gotab](https://github.com/Psylar87/gotab) - A terminal UI for managing native cron jobs. A visual alternative to crontab -e, built with Go and Bubble Tea. (2 days ago)
-- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (2 days ago)
-- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (3 days ago)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (4 days ago)
-- [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - A Mac menu bar app for running local models with llama.cpp. (6 days ago)
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (1 day ago)
+- [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale &amp; LAN. (3 days ago)
+- [Psylar87/gotab](https://github.com/Psylar87/gotab) - A terminal UI for managing native cron jobs. A visual alternative to crontab -e, built with Go and Bubble Tea. (3 days ago)
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (3 days ago)
+- [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (4 days ago)
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC (5 days ago)
+- [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - A Mac menu bar app for running local models with llama.cpp. (1 week ago)
 - [mshll/ghostwriter](https://github.com/mshll/ghostwriter) - System-wide, on-device AI autocomplete for macOS (1 week ago)
 - [bramble-sh/bramble](https://github.com/bramble-sh/bramble) - Local-first password manager with direct device-to-device sync (1 week ago)
 - [cristipufu/strata-files](https://github.com/cristipufu/strata-files) - Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage map, dual pane. (1 week ago)
