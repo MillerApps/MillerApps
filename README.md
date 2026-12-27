@@ -27,6 +27,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### 🔨 My recent Pull Requests
 
+- [feat(terminal): add rex inline image support](https://github.com/Achno/gowall/pull/112) on [Achno/gowall](https://github.com/Achno/gowall) (today)
 - [chore: Update Paneru to version 0.3.7](https://github.com/karinushka/homebrew-paneru/pull/1) on [karinushka/homebrew-paneru](https://github.com/karinushka/homebrew-paneru) (9 months ago)
 - [[WIP] chore: bump homebrew version to 5.1.0](https://github.com/zhaofengli/nix-homebrew/pull/129) on [zhaofengli/nix-homebrew](https://github.com/zhaofengli/nix-homebrew) (9 months ago)
 - [feat: inline with resizing](https://github.com/Achno/gowall/pull/40) on [Achno/gowall](https://github.com/Achno/gowall) (2 years ago)
@@ -34,7 +35,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [chore: swtich to homebrew-core](https://github.com/Achno/gowall/pull/37) on [Achno/gowall](https://github.com/Achno/gowall) (2 years ago)
 - [feat: install with homebrew](https://github.com/Achno/gowall/pull/32) on [Achno/gowall](https://github.com/Achno/gowall) (2 years ago)
 - [[nix/en] update to string interpolation](https://github.com/adambard/learnxinyminutes-docs/pull/5240) on [adambard/learnxinyminutes-docs](https://github.com/adambard/learnxinyminutes-docs) (2 years ago)
-- [[Brew] Add Warp ](https://github.com/raycast/extensions/pull/11180) on [raycast/extensions](https://github.com/raycast/extensions) (2 years ago)
 
 #### 📓 Gists I wrote
 
