@@ -46,6 +46,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
+- [tsilenzio/sidecarctl](https://github.com/tsilenzio/sidecarctl) - Start and stop Sidecar from the command line on macOS: connect an iPad over the cable or Wi-Fi from a script or a shortcut. (today)
 - [fursonek/smooth](https://github.com/fursonek/smooth) - A bar, home panel, Start and window switcher for Windows 11, written in Rust (1 day ago)
 - [Melkeydev/cull](https://github.com/Melkeydev/cull) -  (1 day ago)
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood (3 days ago)
@@ -55,7 +56,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (6 days ago)
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (1 week ago)
 - [ggml-org/Llama-macOS](https://github.com/ggml-org/Llama-macOS) - A Mac menu bar app for running local models with llama.cpp. (1 week ago)
-- [mshll/ghostwriter](https://github.com/mshll/ghostwriter) - System-wide, on-device AI autocomplete for macOS (1 week ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
