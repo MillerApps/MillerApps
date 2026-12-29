@@ -46,6 +46,7 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 
 #### ⭐ Recent Stars
 
+- [richardr1126/openreader](https://github.com/richardr1126/openreader) - An open-source read-along document reader server with high-quality TTS options, synchronized highlighting, and audiobook export for EPUB, PDF, DOCX, TXT, and MD. (today)
 - [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - A native keyboard launcher for macOS, Windows, and Linux, written in Blood. (today)
 - [tsilenzio/sidecarctl](https://github.com/tsilenzio/sidecarctl) - Start and stop Sidecar from the command line on macOS: connect an iPad over the cable or Wi-Fi from a script or a shortcut. (1 day ago)
 - [fursonek/smooth](https://github.com/fursonek/smooth) - A bar, home panel, Start and window switcher for Windows 11, written in Rust (2 days ago)
@@ -55,7 +56,6 @@ The name is Tyler, I'm a fool who lost his way in the tech world! Currently, try
 - [Psylar87/gotab](https://github.com/Psylar87/gotab) - A terminal UI for managing native cron jobs. A visual alternative to crontab -e, built with Go and Bubble Tea. (6 days ago)
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. (6 days ago)
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything. (1 week ago)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT &#43; No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (1 week ago)
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
